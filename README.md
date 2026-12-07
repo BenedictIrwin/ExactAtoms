@@ -1,2 +1,49 @@
+![ExactAtoms](images/hero.png)
+
 # ExactAtoms
-Exact Solutions for Atomic Wavefunctions
+
+**An ongoing project to solve atomic wavefunctions exactly, by reverse engineering them from exact data.**
+
+Near the nucleus, the wavefunction of an atom has a series expansion that Fock found in 1954. It contains powers of the hyperradius R and of ln R, and its coefficients are fixed by the Schrödinger equation. Finding them exactly has been an open problem since then, even for helium. This repository collects working papers that compute these coefficients exactly, atom by atom, and the rules that connect them across atoms.
+
+The method is simple to state. We compute long runs of exact rational and algebraic numbers for the coefficients. [Vitrify Exact Learning](https://arxiv.org/abs/2611.30886) then works backwards from the numbers: it finds the recurrence, differential equation or closed form that produces them, which is checked on terms it was not shown. The structure is found first in the data and then proved where possible. Every statement in the papers says whether it is proved, computed exactly, or checked on exact data.
+
+![Atoms covered](images/atoms.png)
+
+## Papers
+
+These are working papers. Each carries the date of its version and a table of when each main result was first found.
+
+| | Paper |
+|---|---|
+| **H** | Hydrogen family (H⁻, H₂⁺, H₂, H₃⁺ and more): in progress |
+| **He** | [Separable Coulomb products and the logarithmic sector of the helium Fock expansion](atoms/He/irwin_helium_fock.pdf) |
+| **Li** | [The logarithms of the lithium Fock expansion at the nucleus](atoms/Li/irwin_lithium_fock.pdf) |
+| **Be** | [The first logarithms of the beryllium Fock expansion at the nucleus](atoms/Be/irwin_beryllium_fock.pdf) |
+| **B** | [The first logarithm of the boron Fock expansion at the nucleus](atoms/B/irwin_boron_fock.pdf) |
+| **C** | [The first logarithm of the carbon Fock expansion at the nucleus](atoms/C/irwin_carbon_fock.pdf) |
+| **N** | [The first logarithm of the nitrogen Fock expansion at the nucleus](atoms/N/irwin_nitrogen_fock.pdf) |
+| **General** | [Electron deletion and coupling graphs in the Fock expansions of atoms](general/irwin_atom_chain_fock.pdf) |
+| **General** | [General rules for the first logarithms of the Fock expansions of atoms, ions and other Coulomb systems](general/irwin_atoms_general_fock.pdf) |
+| **Molecules** | Helium dimer: in progress |
+
+## What connects the atoms
+
+Give every electron its own coupling, λᵢ, in the Hamiltonian. Setting one λ to zero removes that electron, so lithium becomes helium, and helium becomes hydrogen. Removing an electron turns out to be an exact average, so each atom inherits the exact results of the atoms before it. Each term of the expansion is a graph on the electrons, and each atom adds new graphs only from a fixed order onwards.
+
+![Coupling graphs](images/graph_series.png)
+
+The figure below counts, for each atom and ion, how much of the expansion is now known exactly and in what form. It counts terms of the expansion; it is not a share of the wavefunction's norm.
+
+![How much is known](images/coverage.png)
+
+## Links
+
+- **Vitrify Exact Learning:** the method, [arXiv:2611.30886](https://arxiv.org/abs/2611.30886).
+- **Vitrify Gems:** exact results found with Exact Learning across physics and mathematics, at [vitrify.ai/gems](https://vitrify.ai/gems).
+
+## Authors
+
+Benedict W. J. Irwin, Alex Mathiasen and Tom Etminan, [Vitrify Labs](https://vitrify.ai), London.
+
+Contact: ben@vitrify.ai
