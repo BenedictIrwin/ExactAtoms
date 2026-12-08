@@ -16,7 +16,7 @@ These are working papers. Each carries the date of its version and a table of wh
 
 | | Paper |
 |---|---|
-| **H** | Hydrogen family (H⁻, H₂⁺, H₂, H₃⁺ and more): in progress |
+| **H** | [Logarithmic towers in the united-atom expansion of the H₂⁺ ground state](atoms/H/irwin_hydrogen_family.pdf) |
 | **He** | [Separable Coulomb products and the logarithmic sector of the helium Fock expansion](atoms/He/irwin_helium_fock.pdf) |
 | **Li** | [The logarithms of the lithium Fock expansion at the nucleus](atoms/Li/irwin_lithium_fock.pdf) |
 | **Be** | [The first logarithms of the beryllium Fock expansion at the nucleus](atoms/Be/irwin_beryllium_fock.pdf) |
@@ -25,7 +25,9 @@ These are working papers. Each carries the date of its version and a table of wh
 | **N** | [The first logarithm of the nitrogen Fock expansion at the nucleus](atoms/N/irwin_nitrogen_fock.pdf) |
 | **General** | [Electron deletion and coupling graphs in the Fock expansions of atoms](general/irwin_atom_chain_fock.pdf) |
 | **General** | [General rules for the first logarithms of the Fock expansions of atoms, ions and other Coulomb systems](general/irwin_atoms_general_fock.pdf) |
-| **Molecules** | Helium dimer: in progress |
+| **Molecules** | [The helium Fock logarithm in the field of a second atom](molecules/dimer/irwin_helium_dimer_fock.pdf) |
+| **Molecules** | [Local Fock expansions at the nuclei of first-row diatomic molecules](molecules/diatomic/irwin_diatomic_fock.pdf) |
+| **Exotic** | [The first logarithm of the Fock expansion for positronium complexes: Ps₂, PsH, HePs, LiPs and CPs](exotic/positronium/irwin_positronium_fock.pdf) |
 
 ## What connects the atoms
 
