@@ -12,16 +12,16 @@ The method is simple to state. We compute long runs of exact rational and algebr
 
 ## Papers
 
-These are working papers. Each carries the date of its version and a table of when each main result was first found.
+These are working papers. Each carries the date of its version and a table of when each main result was first found. The helium to carbon papers come with a supplementary archive of the scripts, exact data and run logs that reproduce every coefficient, table and check; it runs with public Python packages (python-flint, mpmath, SymPy, NumPy, SciPy).
 
 | | Paper |
 |---|---|
 | **H** | [Logarithmic towers in the united-atom expansion of the H₂⁺ ground state](atoms/H/irwin_hydrogen_family.pdf) |
-| **He** | [Separable Coulomb products and the logarithmic sector of the helium Fock expansion](atoms/He/irwin_helium_fock.pdf) |
-| **Li** | [The logarithms of the lithium Fock expansion at the nucleus](atoms/Li/irwin_lithium_fock.pdf) |
-| **Be** | [The first logarithms of the beryllium Fock expansion at the nucleus](atoms/Be/irwin_beryllium_fock.pdf) |
-| **B** | [The first logarithm of the boron Fock expansion at the nucleus](atoms/B/irwin_boron_fock.pdf) |
-| **C** | [The first logarithm of the carbon Fock expansion at the nucleus](atoms/C/irwin_carbon_fock.pdf) |
+| **He** | [Separable Coulomb products and the logarithmic sector of the helium Fock expansion](atoms/He/irwin_helium_fock.pdf) · [code and data](atoms/He/irwin_helium_fock_si.zip) |
+| **Li** | [The logarithms of the lithium Fock expansion at the nucleus](atoms/Li/irwin_lithium_fock.pdf) · [code and data](atoms/Li/irwin_lithium_fock_si.zip) |
+| **Be** | [The first logarithms of the beryllium Fock expansion at the nucleus](atoms/Be/irwin_beryllium_fock.pdf) · [code and data](atoms/Be/irwin_beryllium_fock_si.zip) |
+| **B** | [The first logarithm of the boron Fock expansion at the nucleus](atoms/B/irwin_boron_fock.pdf) · [code and data](atoms/B/irwin_boron_fock_si.zip) |
+| **C** | [The first logarithm of the carbon Fock expansion at the nucleus](atoms/C/irwin_carbon_fock.pdf) · [code and data](atoms/C/irwin_carbon_fock_si.zip) |
 | **N** | [The first logarithm of the nitrogen Fock expansion at the nucleus](atoms/N/irwin_nitrogen_fock.pdf) |
 | **General** | [Electron deletion and coupling graphs in the Fock expansions of atoms](general/irwin_atom_chain_fock.pdf) |
 | **General** | [General rules for the first logarithms of the Fock expansions of atoms, ions and other Coulomb systems](general/irwin_atoms_general_fock.pdf) |
