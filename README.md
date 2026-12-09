@@ -33,6 +33,8 @@ These are working papers. Each carries the date of its version and a table of wh
 
 Give every electron its own coupling, λᵢ, in the Hamiltonian. Setting one λ to zero removes that electron, so lithium becomes helium, and helium becomes hydrogen. Removing an electron turns out to be an exact average, so each atom inherits the exact results of the atoms before it. Each term of the expansion is a graph on the electrons, and each atom adds new graphs only from a fixed order onwards.
 
+The general paper also gives the first logarithm of the neon ground state, R¹² ln R, exactly for both of its starting functions. It has the same form as in every lighter atom: no Z² term, the Z term a rational part plus a rational multiple of 1/π, and the Z⁰ term a rational part plus a rational multiple of √3/π.
+
 ![Coupling graphs](images/graph_series.png)
 
 The figure below counts, for each atom and ion, how much of the expansion is now known exactly and in what form. It counts terms of the expansion; it is not a share of the wavefunction's norm.
