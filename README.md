@@ -23,6 +23,9 @@ These are working papers. Each carries the date of its version and a table of wh
 | **B** | [The first logarithm of the boron Fock expansion at the nucleus](atoms/B/irwin_boron_fock.pdf) · [code and data](atoms/B/irwin_boron_fock_si.zip) |
 | **C** | [The first logarithm of the carbon Fock expansion at the nucleus](atoms/C/irwin_carbon_fock.pdf) · [code and data](atoms/C/irwin_carbon_fock_si.zip) |
 | **N** | [The first logarithm of the nitrogen Fock expansion at the nucleus](atoms/N/irwin_nitrogen_fock.pdf) |
+| **O** | [The first logarithm of the oxygen Fock expansion at the nucleus](atoms/O/irwin_oxygen_fock.pdf) |
+| **F** | [The first logarithm of the fluorine Fock expansion at the nucleus](atoms/F/irwin_fluorine_fock.pdf) |
+| **Ne** | [The first logarithm of the neon Fock expansion at the nucleus](atoms/Ne/irwin_neon_fock.pdf) |
 | **General** | [Electron deletion and coupling graphs in the Fock expansions of atoms](general/irwin_atom_chain_fock.pdf) |
 | **General** | [General rules for the first logarithms of the Fock expansions of atoms, ions and other Coulomb systems](general/irwin_atoms_general_fock.pdf) |
 | **Molecules** | [The helium Fock logarithm in the field of a second atom](molecules/dimer/irwin_helium_dimer_fock.pdf) |
@@ -33,7 +36,7 @@ These are working papers. Each carries the date of its version and a table of wh
 
 Give every electron its own coupling, λᵢ, in the Hamiltonian. Setting one λ to zero removes that electron, so lithium becomes helium, and helium becomes hydrogen. Removing an electron turns out to be an exact average, so each atom inherits the exact results of the atoms before it. Each term of the expansion is a graph on the electrons, and each atom adds new graphs only from a fixed order onwards.
 
-The general paper also gives the first logarithm of the neon ground state, R¹² ln R, exactly for both of its starting functions. It has the same form as in every lighter atom: no Z² term, the Z term a rational part plus a rational multiple of 1/π, and the Z⁰ term a rational part plus a rational multiple of √3/π.
+The first logarithms of oxygen (R¹⁰ ln R), fluorine (R¹¹ ln R) and neon (R¹² ln R) are now exact as well, each in its own paper. They have the same form as in every lighter atom: no Z² term, the Z term a rational part plus a rational multiple of 1/π, and the Z⁰ term a rational part plus a rational multiple of √3/π.
 
 ![Coupling graphs](images/graph_series.png)
 
