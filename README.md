@@ -36,6 +36,8 @@ These are working papers. Each carries the date of its version and a table of wh
 
 Give every electron its own coupling, λᵢ, in the Hamiltonian. Setting one λ to zero removes that electron, so lithium becomes helium, and helium becomes hydrogen. Removing an electron turns out to be an exact average, so each atom inherits the exact results of the atoms before it. Each term of the expansion is a graph on the electrons, and each atom adds new graphs only from a fixed order onwards.
 
+The helium paper also follows the energy as a function of 1/Z down to the critical nuclear charge, where the ground state reaches the ionisation threshold. It gives 2400 coefficients of the 1/Z expansion and a Coulomb effective-range equation, fitted to bound states alone, that predicts the resonance below the critical charge and the growth of the coefficients at large order.
+
 The first logarithms of oxygen (R¹⁰ ln R), fluorine (R¹¹ ln R) and neon (R¹² ln R) are now exact as well, each in its own paper. They have the same form as in every lighter atom: no Z² term, the Z term a rational part plus a rational multiple of 1/π, and the Z⁰ term a rational part plus a rational multiple of √3/π.
 
 ![Coupling graphs](images/graph_series.png)
