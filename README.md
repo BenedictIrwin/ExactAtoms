@@ -12,12 +12,15 @@ The method is simple to state. We compute long runs of exact rational and algebr
 
 ## Papers
 
-These are working papers. Each carries the date of its version and a table of when each main result was first found. The helium to carbon papers come with a supplementary archive of the scripts, exact data and run logs that reproduce every coefficient, table and check; it runs with public Python packages (python-flint, mpmath, SymPy, NumPy, SciPy).
+These are working papers. Each carries the date of its version and a table of when each main result was first found. The helium to carbon papers include supplementary archives with code and data for use with public Python packages. The [helium guide](atoms/He/README.md) distinguishes exact calculations, rigorous bounds and numerical proposals. The third new helium supplement includes direct numerical quadrature and checks proposed constants against stored high-precision integrations.
 
 | | Paper |
 |---|---|
 | **H** | [Logarithmic towers in the united-atom expansion of the H₂⁺ ground state](atoms/H/irwin_hydrogen_family.pdf) |
 | **He** | [Separable Coulomb products and the logarithmic sector of the helium Fock expansion](atoms/He/irwin_helium_fock.pdf) · [code and data](atoms/He/irwin_helium_fock_si.zip) |
+| **He I** | [Helium Fock logarithms across symmetry classes and a dilogarithm formula for the singlet](atoms/He/irwin_helium_states.pdf) · [Source, code and data](atoms/He/irwin_helium_states_si.zip) |
+| **He II** | [The helium ground state from finite matrices and pointwise error bounds](atoms/He/irwin_helium_ground.pdf) · [Source, code and data](atoms/He/irwin_helium_ground_si.zip) |
+| **He III** | [Positive Coulomb returns and four constants for every free helium inverse moment](atoms/He/irwin_helium_returns.pdf) · [Source, code and data](atoms/He/irwin_helium_returns_si.zip) |
 | **Li** | [The logarithms of the lithium Fock expansion at the nucleus](atoms/Li/irwin_lithium_fock.pdf) · [code and data](atoms/Li/irwin_lithium_fock_si.zip) |
 | **Be** | [The first logarithms of the beryllium Fock expansion at the nucleus](atoms/Be/irwin_beryllium_fock.pdf) · [code and data](atoms/Be/irwin_beryllium_fock_si.zip) |
 | **B** | [The first logarithm of the boron Fock expansion at the nucleus](atoms/B/irwin_boron_fock.pdf) · [code and data](atoms/B/irwin_boron_fock_si.zip) |
@@ -36,7 +39,7 @@ These are working papers. Each carries the date of its version and a table of wh
 
 Give every electron its own coupling, λᵢ, in the Hamiltonian. Setting one λ to zero removes that electron, so lithium becomes helium, and helium becomes hydrogen. Removing an electron turns out to be an exact average, so each atom inherits the exact results of the atoms before it. Each term of the expansion is a graph on the electrons, and each atom adds new graphs only from a fixed order onwards.
 
-The helium paper also follows the energy as a function of 1/Z down to the critical nuclear charge, where the ground state reaches the ionisation threshold. It gives 2400 coefficients of the 1/Z expansion and a Coulomb effective-range equation, fitted to bound states alone, that predicts the resonance below the critical charge and the growth of the coefficients at large order.
+The original helium paper also follows the energy as a function of 1/Z down to the critical nuclear charge, where the ground state reaches the ionisation threshold. It gives 2400 coefficients of the 1/Z expansion and a Coulomb effective-range equation, fitted to bound states alone, that predicts the resonance below the critical charge and the growth of the coefficients at large order.
 
 The first logarithms of oxygen (R¹⁰ ln R), fluorine (R¹¹ ln R) and neon (R¹² ln R) are now exact as well, each in its own paper. They have the same form as in every lighter atom: no Z² term, the Z term a rational part plus a rational multiple of 1/π, and the Z⁰ term a rational part plus a rational multiple of √3/π.
 
