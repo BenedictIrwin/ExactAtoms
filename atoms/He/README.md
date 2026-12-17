@@ -1,6 +1,6 @@
 # Helium
 
-These papers study nonrelativistic helium with an infinitely massive point nucleus in atomic units. The first paper gives the background. The three papers dated 17 December 2026 can be read independently.
+These papers study nonrelativistic helium with an infinitely massive point nucleus in atomic units. The first paper gives the background. Papers I–IV are dated 17 December 2026. Paper IV uses two bounds from III.
 
 | Start here for | Working paper | Supplement |
 |---|---|---|
@@ -8,6 +8,7 @@ These papers study nonrelativistic helium with an infinitely massive point nucle
 | I · Local logarithms | [Helium Fock logarithms across symmetry classes and a dilogarithm formula for the singlet](irwin_helium_states.pdf) | [Source, code and data](irwin_helium_states_si.zip) |
 | II · Energy and wavefunction | [The helium ground state from finite matrices and pointwise error bounds](irwin_helium_ground.pdf) | [Source, code and data](irwin_helium_ground_si.zip) |
 | III · Coulomb integrals | [Positive Coulomb returns and four constants for every free helium inverse moment](irwin_helium_returns.pdf) | [Source, code and data](irwin_helium_returns_si.zip) |
+| IV · Triple contact | [Triple contact in helium Coulomb iterates](irwin_helium_contacts.pdf) | [Source, code and data](irwin_helium_contacts_si.zip) |
 
 ## How the results fit together
 
@@ -17,6 +18,8 @@ These papers study nonrelativistic helium with an infinitely massive point nucle
 
 **III** expresses the ground energy through repeated Coulomb interactions. All free inverse moments of the first pair source lie in the rational span of $1,1/\pi,\pi,\log 2$. The three proposed formulas for mixed nuclear and pair terms are numerical identifications. Their independent rigorous intervals are wider than the precision suggested by the formulas.
 
-A finite closed form for the interacting ground energy remains open. Each new supplement includes the manuscript source, a README, `reproduce.py` and an example transcript. The programs use public Python packages. The third supplement recomputes direct numerical quadrature and compares the proposed constants with supplied 9000-bit values.
+**IV** computes the second Coulomb iterate with both electrons at the nucleus and the resulting logarithm in the fourth iterate. It gives a finite formula for any number of consecutive pair interactions. For the mixed cubic integral in III, the paper proves the proposed simplification of its spherical part. The corresponding formula for higher angular momenta remains open.
+
+A finite closed form for the interacting ground energy remains open. Each supplement to I–IV includes the manuscript source, a README, `reproduce.py` and an example transcript. The programs use public Python packages. Supplement III compares proposed constants with supplied 9000-bit values. Supplement IV checks the first twelve pair contacts by two independent calculations.
 
 [All atoms](../../README.md)

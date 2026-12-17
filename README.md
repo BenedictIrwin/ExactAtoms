@@ -12,7 +12,7 @@ The method is simple to state. We compute long runs of exact rational and algebr
 
 ## Papers
 
-These are working papers. Each carries the date of its version and a table of when each main result was first found. The helium to carbon papers include supplementary archives with code and data for use with public Python packages. The [helium guide](atoms/He/README.md) distinguishes exact calculations, rigorous bounds and numerical proposals. The third new helium supplement includes direct numerical quadrature and checks proposed constants against stored high-precision integrations.
+These are working papers. Each carries the date of its version and a table of when each main result was first found. The helium to carbon papers include supplementary archives with code and data for use with public Python packages. The [helium guide](atoms/He/README.md) distinguishes exact calculations, rigorous bounds and numerical proposals. Helium III and IV connect repeated Coulomb interactions to the amplitude at the nucleus and the logarithms of the wavefunction.
 
 | | Paper |
 |---|---|
@@ -21,6 +21,7 @@ These are working papers. Each carries the date of its version and a table of wh
 | **He I** | [Helium Fock logarithms across symmetry classes and a dilogarithm formula for the singlet](atoms/He/irwin_helium_states.pdf) · [Source, code and data](atoms/He/irwin_helium_states_si.zip) |
 | **He II** | [The helium ground state from finite matrices and pointwise error bounds](atoms/He/irwin_helium_ground.pdf) · [Source, code and data](atoms/He/irwin_helium_ground_si.zip) |
 | **He III** | [Positive Coulomb returns and four constants for every free helium inverse moment](atoms/He/irwin_helium_returns.pdf) · [Source, code and data](atoms/He/irwin_helium_returns_si.zip) |
+| **He IV** | [Triple contact in helium Coulomb iterates](atoms/He/irwin_helium_contacts.pdf) · [Source, code and data](atoms/He/irwin_helium_contacts_si.zip) |
 | **Li** | [The logarithms of the lithium Fock expansion at the nucleus](atoms/Li/irwin_lithium_fock.pdf) · [code and data](atoms/Li/irwin_lithium_fock_si.zip) |
 | **Be** | [The first logarithms of the beryllium Fock expansion at the nucleus](atoms/Be/irwin_beryllium_fock.pdf) · [code and data](atoms/Be/irwin_beryllium_fock_si.zip) |
 | **B** | [The first logarithm of the boron Fock expansion at the nucleus](atoms/B/irwin_boron_fock.pdf) · [code and data](atoms/B/irwin_boron_fock_si.zip) |
