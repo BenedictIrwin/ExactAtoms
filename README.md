@@ -25,6 +25,7 @@ These are working papers. Each carries the date of its version and a table of wh
 | **He IV** | [Triple contact in helium Coulomb iterates](atoms/He/irwin_helium_contacts.pdf) · [Source, code and data](atoms/He/irwin_helium_contacts_si.zip) |
 | **He** | [A constructive solution for the helium ground state](atoms/He/irwin_helium_solution.pdf) · [Source and tables of values](atoms/He/irwin_helium_solution_si.zip) |
 | **Li** | [The logarithms of the lithium Fock expansion at the nucleus](atoms/Li/irwin_lithium_fock.pdf) · [code and data](atoms/Li/irwin_lithium_fock_si.zip) |
+| **Li⁺** | [The lithium cation ground state: exact series and 107 significant figures](atoms/Li/irwin_lithium_cation_107_figures.pdf) · 19 December 2026 |
 | **Be** | [The first logarithms of the beryllium Fock expansion at the nucleus](atoms/Be/irwin_beryllium_fock.pdf) · [code and data](atoms/Be/irwin_beryllium_fock_si.zip) |
 | **B** | [The first logarithm of the boron Fock expansion at the nucleus](atoms/B/irwin_boron_fock.pdf) · [code and data](atoms/B/irwin_boron_fock_si.zip) |
 | **C** | [The first logarithm of the carbon Fock expansion at the nucleus](atoms/C/irwin_carbon_fock.pdf) · [code and data](atoms/C/irwin_carbon_fock_si.zip) |
