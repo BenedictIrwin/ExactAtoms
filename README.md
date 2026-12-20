@@ -18,6 +18,7 @@ These are working papers. Each carries the date of its version and a table of wh
 |---|---|
 | **H** | [Logarithmic towers in the united-atom expansion of the H₂⁺ ground state](atoms/H/irwin_hydrogen_family.pdf) |
 | **H⁻** | [The hydrogen anion ground state: exact series and 113 significant figures](atoms/H/irwin_hydrogen_anion_113_figures.pdf) · 18 December 2026 |
+| **H** | [The hydrogen atom ground state: the exact series in the two-electron format](atoms/H/irwin_hydrogen_atom_series.pdf) · 20 December 2026 |
 | **He** | [Separable Coulomb products and the logarithmic sector of the helium Fock expansion](atoms/He/irwin_helium_fock.pdf) · [code and data](atoms/He/irwin_helium_fock_si.zip) |
 | **He I** | [Helium Fock logarithms across symmetry classes and a dilogarithm formula for the singlet](atoms/He/irwin_helium_states.pdf) · [Source, code and data](atoms/He/irwin_helium_states_si.zip) |
 | **He II** | [The helium ground state from finite matrices and pointwise error bounds](atoms/He/irwin_helium_ground.pdf) · [Source, code and data](atoms/He/irwin_helium_ground_si.zip) |
