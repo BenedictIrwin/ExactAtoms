@@ -27,7 +27,9 @@ These are working papers. Each carries the date of its version and a table of wh
 | **Li** | [The logarithms of the lithium Fock expansion at the nucleus](atoms/Li/irwin_lithium_fock.pdf) · [code and data](atoms/Li/irwin_lithium_fock_si.zip) |
 | **Li⁺** | [The lithium cation ground state: exact series and 107 significant figures](atoms/Li/irwin_lithium_cation_107_figures.pdf) · 19 December 2026 |
 | **Be** | [The first logarithms of the beryllium Fock expansion at the nucleus](atoms/Be/irwin_beryllium_fock.pdf) · [code and data](atoms/Be/irwin_beryllium_fock_si.zip) |
+| **Be²⁺** | [The beryllium dication ground state: exact series and 115 significant figures](atoms/Be/irwin_beryllium_dication_115_figures.pdf) · 20 December 2026 |
 | **B** | [The first logarithm of the boron Fock expansion at the nucleus](atoms/B/irwin_boron_fock.pdf) · [code and data](atoms/B/irwin_boron_fock_si.zip) |
+| **B³⁺** | [The boron trication ground state: exact series and 115 significant figures](atoms/B/irwin_boron_trication_115_figures.pdf) · 20 December 2026 |
 | **C** | [The first logarithm of the carbon Fock expansion at the nucleus](atoms/C/irwin_carbon_fock.pdf) · [code and data](atoms/C/irwin_carbon_fock_si.zip) |
 | **N** | [The first logarithm of the nitrogen Fock expansion at the nucleus](atoms/N/irwin_nitrogen_fock.pdf) |
 | **O** | [The first logarithm of the oxygen Fock expansion at the nucleus](atoms/O/irwin_oxygen_fock.pdf) |
